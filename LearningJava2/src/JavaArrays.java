@@ -3,7 +3,7 @@
 
 import java.util.Arrays;
 
-public class arrays {
+public class JavaArrays {
     public static void main(String[] args)
     {
         // array = collection of values of the same data type
