@@ -1,3 +1,5 @@
+// thanks to BroCode on yt for the tutorials
+
 public class Inheritance {
     public static void main(String[] args){
         Dog dog = new Dog();
