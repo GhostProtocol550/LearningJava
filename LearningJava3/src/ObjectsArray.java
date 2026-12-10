@@ -1,3 +1,5 @@
+// thanks to BroCode on yt for the tutorials
+
 public class ObjectsArray {
     public static void main(String[] args){
 
