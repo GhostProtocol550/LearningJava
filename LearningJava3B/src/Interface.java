@@ -1,3 +1,5 @@
+// thanks to BroCode on yt for the tutorials
+
 public class Interface {
     public static void main(String[] args){
 
